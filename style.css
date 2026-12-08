@@ -782,3 +782,25 @@ a { color: var(--link); text-underline-offset: 0.2em; }
   font-size: 0.8rem;
   vertical-align: middle;
 }
+
+/* ---------- Updates ---------- */
+.hero {
+  padding-block: 2rem 3rem;
+  background: radial-gradient(ellipse at 50% 0, rgba(255,255,255,.10), transparent 60%),
+    radial-gradient(rgba(255,255,255,.13) 1px, transparent 1.5px) 0 0 / 22px 22px, var(--paper);
+}
+@media (min-width: 56rem) { .hero-grid { align-items: start; } }
+.hero h1 { font-size: clamp(3.75rem, 10vw, 7rem); line-height: .95; }
+.lede { margin-top: 1.25rem; }
+.brand { font-family: var(--font-mono); }
+.hero-side { gap: .75rem; width: 100%; max-width: 22rem; }
+.art-dots { display: flex; justify-content: center; gap: 6px; margin-top: .4rem; }
+.art-dots span { width: 7px; height: 7px; border-radius: 50%; background: #555; }
+.art-dots span.on { background: #fff; }
+.file-summary { border: 1px solid rgba(255,255,255,.1); padding: .9rem 1rem; }
+.file-summary div + div { margin-top: .6rem; padding-top: .6rem; }
+.file-summary dd { font-size: 1rem; }
+.file-summary div:nth-child(1) dt { color: #7dd3fc; }
+.file-summary div:nth-child(2) dt { color: #86efac; }
+.file-summary div:nth-child(3) dt { color: #fcd34d; }
+.marker { font-size: 0; width: 14px; height: 14px; padding: 0; margin-top: .5rem; border-radius: 50%; clip-path: none; justify-self: center; align-self: start; }

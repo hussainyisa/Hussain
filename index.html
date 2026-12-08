@@ -19,6 +19,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap">
   <link rel="stylesheet" href="style.css">
   <script src="main.js" defer></script>
+  <script src="dots.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -27,7 +28,7 @@
   <div class="progress" aria-hidden="true"><span id="progress"></span></div>
 
   <header class="site-header">
-    <a class="brand" href="#top">Hussain Yisa</a>
+    <a class="brand" href="#top" aria-label="Hussain Yisa, back to top">HY //</a>
     <nav class="nav" aria-label="Main">
       <a href="#skills">Skills</a>
       <a href="#work">Work</a>
@@ -41,8 +42,6 @@
 
     <!-- HERO -->
     <section class="hero" id="top">
-      <!-- Animated network that reacts to the cursor (drawn by main.js) -->
-      <canvas class="net" id="net" aria-hidden="true"></canvas>
       <div class="wrap hero-grid">
         <div class="hero-main">
           <h1>
@@ -50,20 +49,16 @@
             <span>Yisa</span>
           </h1>
 
-          <p class="role"><a href="https://twinspark.digital/" target="_blank" rel="noopener">Co-founder-Twinspark Digital</a></p>
+          <p class="role"><a href="https://twinspark.digital/" target="_blank" rel="noopener">Co-founder — Twinspark Digital <span aria-hidden="true">↗</span></a></p>
 
           <!-- EDIT: the three highlighted phrases get "redacted" then revealed when the page loads. -->
           <p class="lede" id="lede">
-            I am a <span class="redact">300-level Criminology student</span> with a strong passion for
-            <span class="redact">web development</span> and <span class="redact">cybersecurity</span>.
-            My goal is to leverage the knowledge gained from my criminology studies to advance the field of
-            cybersecurity, and conversely, to apply cybersecurity principles to enrich my understanding of
-            criminology.
+            I’m a <span class="redact">300-level Criminology student</span> building <span class="redact">full-stack web apps</span> and <span class="redact">offensive security labs</span>—bridging behavioral crime analysis with practical cyber defense.
           </p>
 
           <div class="actions">
-            <a class="btn btn-primary" href="#work">See my work</a>
-            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+            <a class="btn btn-primary" href="#work">View Work</a>
+            <a class="btn btn-ghost" href="#contact">Get in Touch</a>
             <button class="redact-toggle" id="redact-toggle" type="button" hidden>Redact</button>
           </div>
         </div>
@@ -146,7 +141,7 @@
         <ol class="exhibits">
 
           <li class="exhibit">
-            <span class="marker" aria-label="Exhibit A">A</span>
+            <span class="marker" aria-label="Exhibit A"></span>
             <div class="exhibit-body">
               <h3>This portfolio</h3>
               <p>
@@ -164,7 +159,7 @@
 
           <!-- EDIT: add more projects by copying a whole <li class="exhibit"> block. -->
           <li class="exhibit">
-            <span class="marker" aria-label="Exhibit B">B</span>
+            <span class="marker" aria-label="Exhibit B"></span>
             <div class="exhibit-body">
               <h3>Built a Mini Security Operations Center with Wazuh: From Real-World Attacks to Automated Response</h3>
               <p>
@@ -179,7 +174,7 @@
           </li>
 
           <li class="exhibit">
-            <span class="marker" aria-label="Exhibit C">C</span>
+            <span class="marker" aria-label="Exhibit C"></span>
             <div class="exhibit-body">
               <h3>Social engineering and phishing as forms of cybercrime <span class="status">In progress</span></h3>
               <p>
@@ -194,7 +189,7 @@
           </li>
 
           <li class="exhibit">
-            <span class="marker" aria-label="Exhibit D">D</span>
+            <span class="marker" aria-label="Exhibit D"></span>
             <div class="exhibit-body">
               <h3>Worked as a market Researcher</h3>
               <p>
